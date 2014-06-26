@@ -4,7 +4,7 @@ The agent communicates over https (443) to the vFense server. In order for the a
 ## Token
 You can retrieve the token in the admin panel or in python.
 ```python
-bpython
+$bpython
 >>> from vFense.core.view.manager import ViewManager
 >>> view = ViewManager('global')
 >>> view.get_token()
@@ -14,6 +14,7 @@ u'2HKF20x7ovFe3jBytRocNZXCh0Gg4swGjkN8Qq6akPA'
 ## Headers needed for agent communication.
 When communicating to the server for the 1st time, you must pass the headers like this.
 ```python
+$bpython
 >>> import requests
 >>> auth_headers = (
     {
