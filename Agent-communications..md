@@ -47,6 +47,86 @@ $bpython
     'https://localhost/rvl/v2/core/checkin', verify=False, headers=auth_headers
 )
 ```
+## Agent v1 Communication URIS
+```json
+{
+    "count": 1, 
+    "vfense_status_code": 1001, 
+    "generic_status_code": 1001, 
+    "message": "get_result_uris - response uris retrieved successfully.", 
+    "db_status_code": 0, 
+    "data": {
+        "reboot": {
+            "response_uri": "rvl/v1/core/results/reboot", 
+            "request_method": "PUT"
+        }, 
+        "check_in": {
+            "response_uri": "rvl/v1/core/checkin", 
+            "request_method": "GET"
+        }, 
+        "uninstall_agent": {
+            "response_uri": "rvl/v1/rv/results/uninstall", 
+            "request_method": "PUT"
+        }, 
+        "startup": {
+            "response_uri": "rvl/v1/core/results/startup", 
+            "request_method": "PUT"
+        }, 
+        "available_agent_update": {
+            "response_uri": "rvl/rv/available_agent_update", 
+            "request_method": "PUT"
+        }, 
+        "updatesapplications": {
+            "response_uri": "rvl/v1/rv/updatesapplications", 
+            "request_method": "PUT"
+        }, 
+        "install_os_apps": {
+            "response_uri": "rvl/v1/rv/results/install/apps/", 
+            "request_method": "PUT"
+        }, 
+        "install_supported_apps": {
+            "response_uri": "rvl/v1/rv/results/install/apps/supported", 
+            "request_method": "PUT"
+        }, 
+        "refresh_response_uris": {
+            "response_uri": "rvl/core/uris/response", 
+            "request_method": "GET"
+        }, 
+        "install_agent_update": {
+            "response_uri": "rvl/v1/rv/results/install/apps/agent", 
+            "request_method": "PUT"
+        }, 
+        "logout": {
+            "response_uri": "rvl/logout", 
+            "request_method": "GET"
+        }, 
+        "shutdown": {
+            "response_uri": "rvl/v1/core/results/shutdown", 
+            "request_method": "PUT"
+        }, 
+        "new_agent": {
+            "response_uri": "rvl/core/newagent", 
+            "request_method": "POST"
+        }, 
+        "login": {
+            "response_uri": "rvl/login", 
+            "request_method": "POST"
+        }, 
+        "install_custom_apps": {
+            "response_uri": "rvl/v1/rv/results/install/apps/custom", 
+            "request_method": "PUT"
+        }, 
+        "monitor_data": {
+            "response_uri": "rvl/v1/monitoring/monitordata", 
+            "request_method": "POST"
+        }, 
+        "uninstall": {
+            "response_uri": "rvl/v1/rv/results/uninstall", 
+            "request_method": "PUT"
+        }
+    }
+}
+```
 ## Agent v2 Communication URIS
 ```json
  {
