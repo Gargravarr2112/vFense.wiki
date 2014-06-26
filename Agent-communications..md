@@ -31,6 +31,7 @@ $bpython
 ```
 When communicating to the server after the 1st time the headers will look like this..
 ```python
+$bpython
 >>> import requests
 >>> auth_headers = (
     {
