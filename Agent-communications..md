@@ -130,78 +130,78 @@ $bpython
 ## Agent v2 Communication URIS
 ```json
  {
-     "count": 1, 
-     "vfense_status_code": 1001, 
-     "generic_status_code": 1001, 
-     "message": "get_result_uris - response uris retrieved successfully.", 
-     "db_status_code": 0, 
-     "data": {
-         "apps_refresh": {
-             "response_uri": "rvl/v2/{0}/apps/apps_refresh", 
-             "request_method": "PUT"
-         }, 
-         "reboot": {
-             "response_uri": "rvl/v2/{0}/core/results/reboot", 
-             "request_method": "PUT"
-         }, 
-         "check_in": {
-             "response_uri": "rvl/v2/{0}/core/checkin", 
-             "request_method": "GET"
-         }, 
-         "uninstall_agent": {
-             "response_uri": "rvl/v2/{0}/apps/results/uninstall", 
-             "request_method": "PUT"
-         }, 
-         "available_agent_update": {
-             "response_uri": "rvl/v2/apps/available_agent_update", 
-             "request_method": "PUT"
-         }, 
-         "startup": {
-             "response_uri": "rvl/v2/{0}/core/results/startup", 
-             "request_method": "PUT"
-         }, 
-         "install_os_apps": {
-             "response_uri": "rvl/v2/{0}/results/apps/os/install", 
-             "request_method": "PUT"
-         }, 
-         "install_supported_apps": {
-             "response_uri": "rvl/v2/{0}/results/apps/install/supported", 
-             "request_method": "PUT"
-         }, 
-         "refresh_response_uris": {
-             "response_uri": "rvl/v2/core/uris/response", 
-             "request_method": "GET"
-         }, 
-         "install_agent_update": {
-             "response_uri": "rvl/v2/{0}/apps/results/apps/agent", 
-             "request_method": "PUT"
-         }, 
-         "shutdown": {
-             "response_uri": "rvl/v2/{0}/core/results/shutdown", 
-             "request_method": "PUT"
-         }, 
-         "new_token": {
-             "response_uri": "rvl/v2/{0}/core/results/newtoken", 
-             "request_method": "PUT"
-         }, 
-         "new_agent": {
-             "response_uri": "rvl/v2/core/newagent", 
-             "request_method": "POST"
-         }, 
-         "install_custom_apps": {
-             "response_uri": "rvl/v2/{0}/results/apps/install/custom", 
-             "request_method": "PUT"
-         }, 
-         "monitor_data": {
-             "response_uri": "rvl/v2/{0}/monitoring/monitordata", 
-             "request_method": "POST"
-         }, 
-         "uninstall": {
-             "response_uri": "rvl/v2/{0}/apps/results/uninstall", 
-             "request_method": "PUT"
-         }
-     }
- }
+    "count": 1, 
+    "vfense_status_code": 1001, 
+    "generic_status_code": 1001, 
+    "message": "get_result_uris - response uris retrieved successfully.", 
+    "db_status_code": 0, 
+    "data": {
+        "refresh_apps": {
+            "response_uri": "rvl/v2/{0}/apps/refresh_apps", 
+            "request_method": "PUT"
+        }, 
+        "reboot": {
+            "response_uri": "rvl/v2/{0}/core/results/reboot", 
+            "request_method": "PUT"
+        }, 
+        "check_in": {
+            "response_uri": "rvl/v2/{0}/core/checkin", 
+            "request_method": "GET"
+        }, 
+        "uninstall_agent": {
+            "response_uri": "rvl/v2/{0}/apps/results/uninstall", 
+            "request_method": "PUT"
+        }, 
+        "available_agent_update": {
+            "response_uri": "rvl/v2/apps/available_agent_update", 
+            "request_method": "PUT"
+        }, 
+        "startup": {
+            "response_uri": "rvl/v2/{0}/core/results/startup", 
+            "request_method": "PUT"
+        }, 
+        "install_os_apps": {
+            "response_uri": "rvl/v2/{0}/results/apps/os/install", 
+            "request_method": "PUT"
+        }, 
+        "install_supported_apps": {
+            "response_uri": "rvl/v2/{0}/results/apps/install/supported", 
+            "request_method": "PUT"
+        }, 
+        "refresh_response_uris": {
+            "response_uri": "rvl/v2/core/uris/response", 
+            "request_method": "GET"
+        }, 
+        "install_agent_update": {
+            "response_uri": "rvl/v2/{0}/apps/results/apps/agent", 
+            "request_method": "PUT"
+        }, 
+        "shutdown": {
+            "response_uri": "rvl/v2/{0}/core/results/shutdown", 
+            "request_method": "PUT"
+        }, 
+        "new_token": {
+            "response_uri": "rvl/v2/{0}/core/results/newtoken", 
+            "request_method": "PUT"
+        }, 
+        "new_agent": {
+            "response_uri": "rvl/v2/core/newagent", 
+            "request_method": "POST"
+        }, 
+        "install_custom_apps": {
+            "response_uri": "rvl/v2/{0}/results/apps/install/custom", 
+            "request_method": "PUT"
+        }, 
+        "monitor_data": {
+            "response_uri": "rvl/v2/{0}/monitoring/monitordata", 
+            "request_method": "POST"
+        }, 
+        "uninstall": {
+            "response_uri": "rvl/v2/{0}/apps/results/uninstall", 
+            "request_method": "PUT"
+        }
+    }
+}
 ```
 
 
