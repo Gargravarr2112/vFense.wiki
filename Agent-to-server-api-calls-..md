@@ -14,7 +14,7 @@ hardware | dict | {'nic': [{'mac': '54ee7516ede6'}]} | None | True
 tags | list | ['TAGID']  | None | True
 plugins | dict | {'rv': {'data': [application data goes in here]}} | None | True
 
-Example of what the agent sends on a new agent request
+### Example of what the agent sends on a new agent request
 
 ```json
 {
@@ -76,7 +76,7 @@ Example of what the agent sends on a new agent request
   }
 } 
 ```
-### Results of the new agent operation
+### Example of the results of the new agent operation.
 ```json
 {
     "data": [
@@ -145,7 +145,7 @@ Example of what the agent sends on a new agent request
                     "request_method": "POST"
                 }, 
                 "install_supported_apps": {
-                    "response_uri": "rvl/v2/f1e2b0fb-5b30-4ed7-89ba-50e65001b525/rv/results/install/apps/supported", 
+                    "response_uri": "rvl/v2/f1e2b0fb-5b30-4ed7-89ba-50e65001b525/apps/results/install/supported", 
                     "request_method": "PUT"
                 }, 
                 "monitor_data": {
