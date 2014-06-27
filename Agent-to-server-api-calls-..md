@@ -17,9 +17,10 @@ plugins | dict | {'rv': {'data': [application data goes in here]}} | None | True
 Example of what the agent sends on a new agent request
 
 ```json
-AGENT_DATA = {
+{
   "operation": "new_agent",
   "views": ["global"],
+  "tags": [],
   "rebooted": "no",
   "system_info": {
     "os_code": "windows",
