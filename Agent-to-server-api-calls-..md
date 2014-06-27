@@ -6,6 +6,6 @@
 **uri** = rvl/v2/core/newagent
 **http method** = POST
 
-dog | bird | cat
-----|------|----
-foo | foo  | foo
+key | value_type | example_value | default
+----|------|-------|-----|
+views| list  | ['global', 'NYC'] | All agents will be added to the global view
