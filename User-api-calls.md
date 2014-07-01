@@ -58,3 +58,20 @@ sort_by | str | user_name | user_name | False
     ]
 }
 ```
+
+## Create User
+**uri** = /api/v1/users
+**http method** = POST
+
+key | value_type | example_value | default | required
+----|------------|----------------------------|---------|---------|
+user_name | string  | linuxdynasty |  | True 
+password | string | vFense#123 (1 digit, 1 uppercase, 1 lowercase, 1 special, total 8 characters|  | True
+full_name | string | Linux Dynasty | None | False
+email | str | test@test.org | None | False
+is_global | boolean | true or false  | false | False
+enabled | boolean | true or false | true | True
+group_ids | list | [group_id1, group_id2] | | False
+view_context | string | global | current_view | False
+
+### Example of what this api returns
