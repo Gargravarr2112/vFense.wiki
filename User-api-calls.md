@@ -75,3 +75,14 @@ group_ids | list | [group_id1, group_id2] | | False
 view_context | string | global | current_view | False
 
 ### Example of what this api returns
+
+
+## Delete Users
+**uri** = /api/v1/users
+**http method** = DELETE
+
+key | value_type | example_value | default | required
+----|------------|----------------------------|---------|---------|
+user_names | list  | [linuxdynasty, foo, bar] |  | True 
+
+### Example of what this api returns
