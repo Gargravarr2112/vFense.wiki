@@ -1,1 +1,2 @@
-Welcome to the vFense wiki!
+Install vFense Server.
+1. https://github.com/toppatch/vFense/wiki/Installing-vFense-Server
