@@ -2,7 +2,8 @@
 1. Install [RethinkDB](http://www.rethinkdb.com/docs/install/)
 
 # Ubuntu 12.0.4 x86_64
-1. Install the dependencies through apt-get`sudo apt-get install python-setuptools python-pip python-lxml python-pycurl python-redis python-openssl python-tornado python-beautifulsoup python-roman python-bcrypt python-ipaddr python-tz python-urlgrabber python-netifaces redis-server nginx-extras python-jsonpickle openssh-server python-simplejson patch git build-essential python-dev`
+1. Install the dependencies through apt-get
+`sudo apt-get install python-setuptools python-pip python-lxml python-pycurl python-redis python-openssl python-tornado python-beautifulsoup python-roman python-bcrypt python-ipaddr python-tz python-urlgrabber python-netifaces redis-server nginx-extras python-jsonpickle openssh-server python-simplejson patch git build-essential python-dev`
 2. Install the the updated modules through pip `sudo pip install --upgrade rq rethinkdb requests apscheduler==2.1.2 tornado-redis xlrd roman six tornado python-dateutil`
 3. sudo git clone https://github.com/toppatch/vFense -b current /opt/TopPatch
 4. Go to Initialize vFense
