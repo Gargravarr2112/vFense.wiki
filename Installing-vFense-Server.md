@@ -54,18 +54,8 @@ info: Storage engine shut down.
 1. Start up Nginx ```bash sudo service nginx restart```
 2. Start up Redis ```bash sudo service redis-server restart```
 3. Start up Rethinkdb ```bash sudo service rethinkdb restart```
-
-
-Start up Redis (CentOS)
-sudo service redis restart
-1
-sudo service redis restart
-Start up vFense
-sudo python /opt/TopPatch/tp/src/daemon/vFensed start
-1
-sudo python /opt/TopPatch/tp/src/daemon/vFensed start
-Go to the agent documentation “
-Once you have at least 1 agent installed, go to the vFense Web UI https://ipaddress/
+4. Start up vFense ```bash sudo python /opt/TopPatch/tp/src/daemon/vFensed start```
+5. Go to the agent documentation.Once you have at least 1 agent installed, go to the vFense Web UI https://ipaddress/
 
 
 # What does initialize_vFense.py do?
