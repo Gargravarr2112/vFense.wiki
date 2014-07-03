@@ -4,15 +4,18 @@
 # Ubuntu 12.0.4 x86_64
 *  Install the dependencies through apt-get.
 ```bash
-sudo apt-get install python-setuptools python-pip python-lxml python-pycurl python-redis python-openssl python-tornado python-beautifulsoup python-roman python-bcrypt python-ipaddr python-tz python-urlgrabber python-netifaces redis-server nginx-extras python-jsonpickle openssh-server python-simplejson patch git build-essential python-dev```
+sudo apt-get install python-setuptools python-pip python-lxml python-pycurl python-redis python-openssl python-tornado python-beautifulsoup python-roman python-bcrypt python-ipaddr python-tz python-urlgrabber python-netifaces redis-server nginx-extras python-jsonpickle openssh-server python-simplejson patch git build-essential python-dev
+```
 
 * Install the the updated modules through pip.
 ```bash
-sudo pip install --upgrade rq rethinkdb requests apscheduler==2.1.2 tornado-redis xlrd roman six tornado python-dateutil```
+sudo pip install --upgrade rq rethinkdb requests apscheduler==2.1.2 tornado-redis xlrd roman six tornado python-dateutil
+```
 
 * Clone the github repository.
 ```bash
-sudo git clone https://github.com/toppatch/vFense -b current /opt/TopPatch```
+sudo git clone https://github.com/toppatch/vFense -b current /opt/TopPatch
+```
 
 * Go to Initialize vFense
 
