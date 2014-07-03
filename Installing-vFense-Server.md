@@ -1,7 +1,6 @@
-# Database
-1. Install [RethinkDB](http://www.rethinkdb.com/docs/install/)
 
 # Ubuntu 12.0.4 x86_64
+* Install [RethinkDB](http://www.rethinkdb.com/docs/install/)
 *  Install the dependencies through apt-get.
 ```bash
 sudo apt-get install python-setuptools python-pip python-lxml python-pycurl python-redis python-openssl python-tornado python-beautifulsoup python-roman python-bcrypt python-ipaddr python-tz python-urlgrabber python-netifaces redis-server nginx-extras python-jsonpickle openssh-server python-simplejson patch git build-essential python-dev
