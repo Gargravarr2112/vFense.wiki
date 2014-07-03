@@ -1,5 +1,4 @@
-
-# Ubuntu 12.0.4 x86_64
+## Ubuntu 12.0.4 x86_64
 * Install [RethinkDB](http://www.rethinkdb.com/docs/install/)
 *  Install the dependencies through apt-get.
 ```bash
@@ -18,7 +17,7 @@ sudo git clone https://github.com/toppatch/vFense -b current /opt/TopPatch
 
 * Go to Initialize vFense
 
-# Initialize vFense
+## Initialize vFense
 Time to initialize the vFense Application. ( Warning, this process deletes everything in the database) Please check below for more options to initialize_vFense.py
 
 ```python
@@ -52,7 +51,7 @@ info: Shutting down storage engine... (This may take a while if you had a lot of
 info: Storage engine shut down.
 ```
 
-# Restart the services that vFense depends on
+## Restart the services that vFense depends on
 1. Start up Nginx ```bash sudo service nginx restart```
 2. Start up Redis ```bash sudo service redis-server restart```
 3. Start up Rethinkdb ```bash sudo service rethinkdb restart```
@@ -60,7 +59,7 @@ info: Storage engine shut down.
 5. Go to the agent documentation.Once you have at least 1 agent installed, go to the vFense Web UI https://ipaddress/
 
 
-# What does initialize_vFense.py do?
+## What does initialize_vFense.py do?
 * Creates the TopPatch User
 * Assigns the correct User Permissions
 * Creates the Nginx configuration file in /etc/nginx/sites-available/vFense.conf
