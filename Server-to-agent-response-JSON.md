@@ -7,12 +7,12 @@ The only way the server can get the agent to do something is through "*operation
 Server response message JSON format:
 ```
 {
-    "count": 1,
-    "vfense_status_code": 1001,
-    "uri": "{what uri this message is returning from}",
-    "http_method": "GET", 
-    "http_status": 200, 
-    "message": "response uris retrieved successfully.",
+    "count": 1, # Check server documentation for more information
+    "vfense_status_code": 1001, # Check server documentation for more information
+    "uri": "what uri this message is returning from",
+    "http_method": "GET/PUT/POST", 
+    "http_status": 200/500/404/405/..., 
+    "message": "Any message the server would like to tell the agent",
     "operations": [
         {
             "operation": "the type of operation",         # Must be a string
