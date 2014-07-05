@@ -59,30 +59,30 @@ sort_by | str | view_name | view_name | False
 }
 ```
 
-## Create User
-**uri** = /api/v1/users
+## Create View
+**uri** = /api/v1/views
 **http method** = POST
 
 key | value_type | example_value | default | required
 ----|------------|----------------------------|---------|---------|
-user_name | string  | linuxdynasty |  | True 
-password | string | vFense#123 (1 digit, 1 uppercase, 1 lowercase, 1 special, total 8 characters|  | True
-full_name | string | Linux Dynasty | None | False
-email | str | test@test.org | None | False
-is_global | boolean | true or false  | false | False
-enabled | boolean | true or false | true | True
-group_ids | list | [group_id1, group_id2] | | False
-view_context | string | global | current_view | False
+view_name | string  | Miami |  | True
+parent_view | string | global | the current view | False
+download_url | string | https://10.0.0.17/packages | the download url for the global view | False
+net_throttle | integer | 100 (The number is in kb) | 0 | False
+cpu_throttle | string | normal  (idle, normal, below_normal, above_normal, high)| normal | False
+server_queue_ttl | integer | 20 (Number of minutes unto the queue expire for an agent | 10 | False
+agent_queue_ttl | integer | 10 ( Number of minutes until an operation expires on the agent | 10 | False
+time_zone | string | America/Argentina/La_Rioja | UTC | False
 
 ### Example of what this api returns
 
 
-## Delete Users
-**uri** = /api/v1/users
+## Delete Views
+**uri** = /api/v1/views
 **http method** = DELETE
 
 key | value_type | example_value | default | required
 ----|------------|----------------------------|---------|---------|
-user_names | list  | [linuxdynasty, foo, bar] |  | True 
+view_names | list  | [linuxdynasty, foo, bar] |  | True 
 
 ### Example of what this api returns
