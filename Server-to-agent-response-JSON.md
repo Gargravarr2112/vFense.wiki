@@ -5,7 +5,7 @@
 The only way the server can get the agent to do something is through "*operations*." We have agreed upon a format for the JSON that the server responds with when the agent does its check-in or when the server has a response from an API call.
 
 Server response message JSON format:
-```
+```json
 {
     "count": 1, # Check server documentation for more information
     "vfense_status_code": 1001, # Check server documentation for more information
@@ -27,7 +27,7 @@ Server response message JSON format:
 In this section we are more concerned about the "*operations*" key. The "*operations*" key must have a list as its value as this is what the agent iterates over to create operations. Each element of this list must be a dictionary containing at a **minimum** the "*operation*" and "*data*" keys. The "*operation*" key specifies what type of operation it is, and the "data" key has all relevant information for that operation. The agent parses the "*data*" key depending on predefined formats which have been agreed upon for each operation, which are then coded into the agent.
 
 Here is an example of the "*refresh_response_uris*" operation. The agent calls upon the "*refresh_response_uris*" API using the "*rvl/v2/core/uris/response*" URI, and the server responds with:
-```
+```json
 {
     "count": 1, 
     "vfense_status_code": 1001, 
