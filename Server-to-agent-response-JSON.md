@@ -7,7 +7,7 @@ The only way the server can get the agent to do something is through "*operation
 Server response message JSON format:
 ```json
 {
-    "count": 1, # Check server documentation for more information
+    "count": 1,                 # Check server documentation for more information
     "vfense_status_code": 1001, # Check server documentation for more information
     "uri": "what uri this message is returning from",
     "http_method": "GET"/"PUT"/"POST", 
