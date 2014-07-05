@@ -40,85 +40,71 @@ Here is an example of the "*refresh_response_uris*" operation. The agent calls u
                 "refresh_apps": {
                     "response_uri": "rvl/v2/{0}/apps/results/refresh_apps", 
                     "request_method": "PUT", 
-                    "operation": "refresh_apps"
                 }, 
                 "reboot": {
                     "response_uri": "rvl/v2/{0}/core/results/reboot", 
                     "request_method": "PUT", 
-                    "operation": "reboot"
                 }, 
                 "check_in": {
                     "response_uri": "rvl/v2/{0}/core/checkin", 
                     "request_method": "GET", 
-                    "operation": "check_in"
                 }, 
                 "uninstall_agent": {
                     "response_uri": "rvl/v2/{0}/apps/results/uninstall", 
                     "request_method": "PUT", 
-                    "operation": "uninstall_agent"
                 }, 
                 "validate_token": {
                     "response_uri": "rvl/v2/core/validate_token", 
                     "request_method": "GET", 
-                    "operation": "validate_token"
                 }, 
                 "available_agent_update": {
                     "response_uri": "rvl/v2/apps/available_agent_update", 
                     "request_method": "PUT", 
-                    "operation": "available_agent_update"
                 }, 
                 "startup": {
                     "response_uri": "rvl/v2/{0}/core/startup", 
                     "request_method": "PUT", 
-                    "operation": "startup"
                 }, 
                 "install_os_apps": {
                     "response_uri": "rvl/v2/{0}/apps/results/install/os", 
                     "request_method": "PUT", 
-                    "operation": "install_os_apps"
                 }, 
                 "install_supported_apps": {
                     "response_uri": "rvl/v2/{0}/apps/results/install/supported", 
                     "request_method": "PUT", 
-                    "operation": "install_supported_apps"
                 }, 
                 "refresh_response_uris": {
                     "response_uri": "rvl/v2/core/uris/response", 
                     "request_method": "GET", 
-                    "operation": "refresh_response_uris"
                 }, 
                 "install_agent_update": {
                     "response_uri": "rvl/v2/{0}/apps/results/install/agent", 
                     "request_method": "PUT", 
-                    "operation": "install_agent_update"
                 }, 
                 "shutdown": {
                     "response_uri": "rvl/v2/{0}/core/results/shutdown", 
                     "request_method": "PUT", 
-                    "operation": "shutdown"
                 }, 
                 "new_token": {
                     "response_uri": "rvl/v2/{0}/core/results/newtoken", 
                     "request_method": "PUT", 
-                    "operation": "new_token"
                 }, 
                 "install_custom_apps": {
                     "response_uri": "rvl/v2/{0}/apps/results/install/custom", 
                     "request_method": "PUT", 
-                    "operation": "install_custom_apps"
                 }, 
                 "monitor_data": {
                     "response_uri": "rvl/v2/{0}/monitoring/monitordata", 
                     "request_method": "POST", 
-                    "operation": "monitor_data"
                 }, 
                 "uninstall": {
                     "response_uri": "rvl/v2/{0}/apps/results/uninstall", 
                     "request_method": "PUT", 
-                    "operation": "uninstall"
                 }
             }
         }
     ]
 }
 ```
+
+As you can see, for the "*refresh_response_uris*" operation, the "*data*" key contains a dictionary, but it can be anything depending on the operation and what has been previously agreed upon.
