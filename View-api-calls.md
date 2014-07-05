@@ -76,7 +76,21 @@ time_zone | string | America/Argentina/La_Rioja | UTC | False
 
 ### Example of what this api returns
 
-## Edit View
+## Delete Views
+**uri** = /api/v1/views
+**http method** = DELETE
+
+key | value_type |          example_value     | default      | required
+----|------------|----------------------------|---------|---------|
+view_names | list  | [linuxdynasty, foo, bar] |  | True 
+
+### Example of what this api returns
+
+***
+# Managing a view
+The api calls below have to deal with editing a view
+
+### Edit properties of a view
 **uri** = /api/v1/view/view_name_goes_here
 **http method** = PUT
 
@@ -91,12 +105,22 @@ time_zone | string | America/Argentina/La_Rioja | UTC | False
 
 ### Example of what this api returns
 
-## Delete Views
-**uri** = /api/v1/views
-**http method** = DELETE
+### Adding or removing of users from a view.
+**uri** = /api/v1/view/view_name_goes_here
+**http method** = POST
 
-key | value_type |          example_value     | default      | required
+key | value_type |        example_value       | default         | required
 ----|------------|----------------------------|---------|---------|
-view_names | list  | [linuxdynasty, foo, bar] |  | True 
+action | string | add (add or delete) | add | True
+usernames | list of strings | [linuxdynasty, humchacon] |  | False
 
 ### Example of what this api returns
+
+### Adding or removing of groups from a view.
+**uri** = /api/v1/view/view_name_goes_here
+**http method** = POST
+
+key | value_type |        example_value       | default         | required
+----|------------|----------------------------|---------|---------|
+action | string | add (add or delete) | add | True
+group_ids | list of strings | [ba9bc494-43b9-4805-9321-a9ed123e3c93]| | False
