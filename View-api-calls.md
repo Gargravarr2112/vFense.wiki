@@ -6,7 +6,7 @@
 **uri** = /api/v1/views
 **http method** = GET
 
-key | value_type | example_value      | default | required
+key | value_type |         example_value      | default | required
 ----|------------|----------------------------|---------|---------|
 view_context| string  | test | None | False 
 parent_view | string | global| false | False
@@ -63,7 +63,7 @@ sort_by | str | view_name | view_name | False
 **uri** = /api/v1/views
 **http method** = POST
 
-key | value_type | example_value     | default         | required
+key | value_type |          example_value     | default         | required
 ----|------------|----------------------------|---------|---------|
 view_name | string  | Miami |  | True
 parent_view | string | global | the current view | False
@@ -80,7 +80,7 @@ time_zone | string | America/Argentina/La_Rioja | UTC | False
 **uri** = /api/v1/view/view_name_goes_here
 **http method** = PUT
 
-key | value_type | example_value       | default         | required
+key | value_type |        example_value       | default         | required
 ----|------------|----------------------------|---------|---------|
 download_url | string | https://10.0.0.17/packages | the download url for the global view | False
 net_throttle | integer | 100 (The number is in kb) | 0 | False
@@ -95,7 +95,7 @@ time_zone | string | America/Argentina/La_Rioja | UTC | False
 **uri** = /api/v1/views
 **http method** = DELETE
 
-key | value_type | example_value     | default      | required
+key | value_type |          example_value     | default      | required
 ----|------------|----------------------------|---------|---------|
 view_names | list  | [linuxdynasty, foo, bar] |  | True 
 
