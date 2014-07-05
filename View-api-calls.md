@@ -76,6 +76,20 @@ time_zone | string | America/Argentina/La_Rioja | UTC | False
 
 ### Example of what this api returns
 
+## Edit View
+**uri** = /api/v1/view/view_name_goes_here
+**http method** = PUT
+
+key | value_type | example_value | default | required
+----|------------|----------------------------|---------|---------|
+download_url | string | https://10.0.0.17/packages | the download url for the global view | False
+net_throttle | integer | 100 (The number is in kb) | 0 | False
+cpu_throttle | string | normal  (idle, normal, below_normal, above_normal, high)| normal | False
+server_queue_ttl | integer | 20 (Number of minutes unto the queue expire for an agent | 10 | False
+agent_queue_ttl | integer | 10 ( Number of minutes until an operation expires on the agent | 10 | False
+time_zone | string | America/Argentina/La_Rioja | UTC | False
+
+### Example of what this api returns
 
 ## Delete Views
 **uri** = /api/v1/views
