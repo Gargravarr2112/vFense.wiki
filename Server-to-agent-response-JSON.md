@@ -1,5 +1,7 @@
 `(Under discussion/development. Things may change from what has been specified.)`
 
+### Agent operations
+
 The only way the server can get the agent to do something is through "*operations*." We have agreed upon a format for the JSON that the server responds with when the agent does its check-in or when the server has a response from an API call.
 
 Server response message JSON format:
