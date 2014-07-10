@@ -13,6 +13,7 @@ sudo pip install --upgrade rq rethinkdb requests apscheduler==2.1.2 tornado-redi
 * Clone the github repository.
 ```bash
 sudo git clone https://github.com/toppatch/vFense -b current /opt/TopPatch
+sudo ln -s /opt/TopPatch/tp/src /usr/local/lib/python2.7/dist-packages/vFense
 ```
 
 * Go to Initialize vFense
