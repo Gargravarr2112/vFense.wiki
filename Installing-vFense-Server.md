@@ -22,7 +22,7 @@ sudo ln -s /opt/TopPatch/tp/src /usr/local/lib/python2.7/dist-packages/vFense
 Time to initialize the vFense Application. ( Warning, this process deletes everything in the database) Please check below for more options to initialize_vFense.py
 
 ```python
-sudo python /opt/TopPatch/tp/src/scripts/initialize_vFense.py --dnsname=dns_goes_here -password=password 
+sudo python /opt/TopPatch/tp/src/scripts/initialize_vFense.py --dnsname=dns_goes_here --password=password 
 Rethink is not Running
 Rethink instances.d directory removed and cleaned
 info: Our machine ID: 1c5e8acc-fdd4-4555-94c2-1c6634e3a958
