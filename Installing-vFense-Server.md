@@ -53,10 +53,10 @@ info: Storage engine shut down.
 ```
 
 ## Restart the services that vFense depends on
-1. Start up Nginx ```bash sudo service nginx restart```
-2. Start up Redis ```bash sudo service redis-server restart```
-3. Start up Rethinkdb ```bash sudo service rethinkdb restart```
-4. Start up vFense ```bash sudo python /opt/TopPatch/tp/src/daemon/vFensed start```
+1. Start up Nginx ```sudo service nginx restart```
+2. Start up Redis ```sudo service redis-server restart```
+3. Start up Rethinkdb ```sudo service rethinkdb restart```
+4. Start up vFense ```sudo python /opt/TopPatch/tp/src/daemon/vFensed start```
 5. Go to the agent documentation.Once you have at least 1 agent installed, go to the vFense Web UI https://ipaddress/
 
 
