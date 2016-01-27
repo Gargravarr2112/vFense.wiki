@@ -1,5 +1,7 @@
 ## Ubuntu 12.0.4 x86_64
 * Install [RethinkDB](http://www.rethinkdb.com/docs/install/)
+Before you perform the actual apt-get install, please run this instead apt-get install rethinkdb=1.16.3~0trusty
+If trusty is the OS you are using. Currently we only support RethinkDB 1.16.3
 *  Install the dependencies through apt-get.
 ```bash
 sudo apt-get install python-setuptools python-pip python-lxml python-pycurl python-redis python-openssl python-tornado python-beautifulsoup python-roman python-bcrypt python-ipaddr python-tz python-urlgrabber python-netifaces redis-server nginx-extras python-jsonpickle openssh-server python-simplejson patch git build-essential python-dev
@@ -7,7 +9,7 @@ sudo apt-get install python-setuptools python-pip python-lxml python-pycurl pyth
 
 * Install the the updated modules through pip.
 ```bash
-sudo pip install --upgrade rq rethinkdb requests apscheduler==2.1.2 tornado-redis xlrd roman six tornado python-dateutil
+sudo pip install --upgrade rq requests apscheduler==2.1.2 tornado-redis xlrd roman six tornado python-dateutil rethinkdb==1.16.0-4
 ```
 
 * Clone the github repository.
