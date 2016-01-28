@@ -2,6 +2,16 @@
 * Install [RethinkDB](http://www.rethinkdb.com/docs/install/)
 Before you perform the actual apt-get install, please run this instead apt-get install rethinkdb=1.16.3~0trusty
 If trusty is the OS you are using. Currently we only support RethinkDB 1.16.3
+
+## Install Latest Nginx from the Nginx PPA
+```bash
+sudo -s
+nginx=stable # use nginx=development for latest development version
+add-apt-repository ppa:nginx/$nginx
+apt-get update
+apt-get install nginx
+```
+
 *  Install the dependencies through apt-get.
 ```bash
 sudo apt-get install python-setuptools python-pip python-lxml python-pycurl python-redis python-openssl python-tornado python-beautifulsoup python-roman python-bcrypt python-ipaddr python-tz python-urlgrabber python-netifaces redis-server nginx-extras python-jsonpickle openssh-server python-simplejson patch git build-essential python-dev
