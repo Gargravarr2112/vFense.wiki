@@ -19,7 +19,7 @@ sudo apt-get install python-setuptools python-pip python-lxml python-pycurl pyth
 
 * Install the the updated modules through pip.
 ```bash
-sudo pip install --upgrade rq requests apscheduler==2.1.2 tornado-redis xlrd roman six tornado python-dateutil rethinkdb==1.16.0-4
+sudo pip install --upgrade rq requests apscheduler==2.1.2 tornado-redis xlrd roman six tornado python-dateutil rethinkdb==1.16.0-4 demjson beautifulsoup
 ```
 
 * Clone the github repository.
